@@ -1,0 +1,282 @@
+{
+  "site": "https://pipa.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/aksesoris/backing-ring/",
+      "score": 90
+    },
+    {
+      "url": "/aksesoris/bolt-nut/",
+      "score": 90
+    },
+    {
+      "url": "/aksesoris/flange/",
+      "score": 90
+    },
+    {
+      "url": "/aksesoris/gasket/",
+      "score": 94
+    },
+    {
+      "url": "/aksesoris/",
+      "score": 87
+    },
+    {
+      "url": "/berita/",
+      "score": 80
+    },
+    {
+      "url": "/fabrikasi/",
+      "score": 94
+    },
+    {
+      "url": "/fitting/adapter/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/cap-end-cap/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/coupler-socket/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/cross/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/elbow/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/flange-adapter/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/",
+      "score": 94
+    },
+    {
+      "url": "/fitting/reducer/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/saddle/",
+      "score": 94
+    },
+    {
+      "url": "/fitting/tee/",
+      "score": 90
+    },
+    {
+      "url": "/fitting/union/",
+      "score": 90
+    },
+    {
+      "url": "/",
+      "score": 91
+    },
+    {
+      "url": "/industri/",
+      "score": 94
+    },
+    {
+      "url": "/instalasi/",
+      "score": 90
+    },
+    {
+      "url": "/konsultasi/",
+      "score": 94
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 90
+    },
+    {
+      "url": "/layanan/",
+      "score": 94
+    },
+    {
+      "url": "/maintenance/",
+      "score": 90
+    },
+    {
+      "url": "/mesin-alat/butt-fusion/",
+      "score": 87
+    },
+    {
+      "url": "/mesin-alat/electrofusion/",
+      "score": 90
+    },
+    {
+      "url": "/mesin-alat/generator/",
+      "score": 90
+    },
+    {
+      "url": "/mesin-alat/hydraulic-unit/",
+      "score": 94
+    },
+    {
+      "url": "/mesin-alat/",
+      "score": 94
+    },
+    {
+      "url": "/mesin-alat/pipe-cutter/",
+      "score": 94
+    },
+    {
+      "url": "/mesin-alat/pipe-peeler/",
+      "score": 87
+    },
+    {
+      "url": "/mesin-alat/pipe-roller/",
+      "score": 90
+    },
+    {
+      "url": "/mesin-alat/pipe-scraper/",
+      "score": 90
+    },
+    {
+      "url": "/mesin-alat/socket-fusion/",
+      "score": 94
+    },
+    {
+      "url": "/pengadaan-material/",
+      "score": 94
+    },
+    {
+      "url": "/pipa/cpvc/",
+      "score": 87
+    },
+    {
+      "url": "/pipa/hdpe/air-limbah/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/hdpe/corrugated/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/hdpe/drainase/",
+      "score": 87
+    },
+    {
+      "url": "/pipa/hdpe/gas/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/hdpe/geopipe/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/hdpe/",
+      "score": 94
+    },
+    {
+      "url": "/pipa/hdpe/irigasi/",
+      "score": 87
+    },
+    {
+      "url": "/pipa/hdpe/pelindung-kabel/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/hdpe/pressure/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/hdpe/spiral/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/",
+      "score": 94
+    },
+    {
+      "url": "/pipa/mpp/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/pex/",
+      "score": 87
+    },
+    {
+      "url": "/pipa/ppr-ct/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/ppr/",
+      "score": 90
+    },
+    {
+      "url": "/pipa/pvc/",
+      "score": 87
+    },
+    {
+      "url": "/pipa/telekomunikasi/",
+      "score": 87
+    },
+    {
+      "url": "/pipa/upvc/",
+      "score": 87
+    },
+    {
+      "url": "/produk/",
+      "score": 94
+    },
+    {
+      "url": "/technical-support/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 90
+    },
+    {
+      "url": "/valve/air/",
+      "score": 87
+    },
+    {
+      "url": "/valve/ball/",
+      "score": 87
+    },
+    {
+      "url": "/valve/butterfly/",
+      "score": 87
+    },
+    {
+      "url": "/valve/check/",
+      "score": 87
+    },
+    {
+      "url": "/valve/foot/",
+      "score": 87
+    },
+    {
+      "url": "/valve/gate/",
+      "score": 87
+    },
+    {
+      "url": "/valve/globe/",
+      "score": 87
+    },
+    {
+      "url": "/valve/",
+      "score": 90
+    },
+    {
+      "url": "/valve/knife-gate/",
+      "score": 87
+    },
+    {
+      "url": "/valve/pressure-reducing/",
+      "score": 87
+    },
+    {
+      "url": "/valve/safety/",
+      "score": 87
+    }
+  ]
+}
